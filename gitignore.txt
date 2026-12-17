@@ -1,0 +1,33 @@
+# Claves y secretos: nunca al repositorio
+.env
+.env.*
+*.key
+*.pem
+*.secret
+.webui_secret_key
+*api-key*
+*apikey*
+*token*
+*credential*
+*password*
+
+# Datos locales de Open WebUI y OmniRoute
+open-webui-data/
+.omniroute/
+*.db
+*.sqlite
+*.sqlite3
+
+# Respaldos
+respaldos/
+*respaldo*
+*backup*
+*.zip
+*.tar.gz
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
